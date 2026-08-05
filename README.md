@@ -31,7 +31,7 @@ Diretorio independente de ferramentas de IA para os **280 milhoes de lusofonos**
 ## Executar localmente
 
 ```bash
-git clone https://github.com/pank770766/siglai-tools.git
+git clone https://github.com/haojiang2013/siglai-tools.git
 cd siglai-tools
 npm install
 npm run dev
