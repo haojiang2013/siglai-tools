@@ -1,0 +1,44 @@
+
+> siglai@0.1.0 build
+> next build
+
+▲ Next.js 16.3.0 (Turbopack)
+✓ Running next.config.ts took 42ms
+
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 1 error:
+./src/lib/tools.ts:26:600
+Error: Expected ',', got ':'
+  [90m24 |[0m ...bestFor:[[32m"Análise de documentos"[0m,[32m"Escrita criativa"[0m,[32m"Investigação"[0m],pricingTiers:[{name.[32m..[0m
+  [90m25 |[0m ...[32ms só em inglês"[0m],bestFor:[[32m"Usuários Google Workspace"[0m,[32m"Pesquisa em tempo real"[0m],pricing...
+[31m[1m>[0m [90m26 |[0m ...[32mÉ gratuito?"[0m,a:[32m"Sim, 100% gratuito."[0m},pros:[[32m"Completamente gratuito"[0m,[32m"Raciocínio profun...[0m
+  [90m   |[0m                                              [31m[1m^[0m
+  [90m27 |[0m ...[32mo para escrita longa"[0m],pricingTiers:[{name:[32m"Grátis"[0m,price:[32m"$0"[0m,features:[[32m"Buscas ilimit...[0m
+  [90m28 |[0m ...[32mConsultas rápidas no chat"[0m]},
+  [90m29 |[0m ...[32mprofissional"[0m],pricingTiers:[{name:[32m"Grátis"[0m,price:[32m"$0"[0m,features:[[32m"250K+ templates"[0m,[32m"1M+...[0m
+
+Parsing ecmascript source code failed
+
+Import traces:
+  App Route:
+    ./src/lib/tools.ts
+    ./src/app/api/search/route.ts
+
+  Server Component:
+    ./src/lib/tools.ts
+    ./src/app/ranking/page.tsx
+
+  Client Component Browser:
+    ./src/lib/tools.ts [Client Component Browser]
+    ./src/app/favoritos/page.tsx [Client Component Browser]
+    ./src/app/favoritos/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/lib/tools.ts [Client Component SSR]
+    ./src/app/favoritos/page.tsx [Client Component SSR]
+    ./src/app/favoritos/page.tsx [Server Component]
+
+
+    at <unknown> (./src/lib/tools.ts:26:600)
